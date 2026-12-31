@@ -2,117 +2,127 @@
   "packs": [
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack1",
-      "version": "1.22",
-      "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack02.zip"
+      "version": "1.23",
+      "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack02_part1.zip"
+    },
+    {
+      "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack1",
+      "version": "1.23",
+      "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack02_part2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack2",
-      "version": "1.33",
-      "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack3.zip"
+      "version": "1.34",
+      "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack3_part1.zip"
+    },
+    {
+      "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack2",
+      "version": "1.34",
+      "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack3_part2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack3",
-      "version": "1.03",
+      "version": "1.04",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack4.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack4",
-      "version": "1.03",
+      "version": "1.04",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack5.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack5",
-      "version": "1.08",
+      "version": "1.09",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack6.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.quizpack6",
-      "version": "1.02",
+      "version": "1.03",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/quizpack7.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.Starterquizpack1",
-      "version": "1.23",
+      "version": "1.24",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/Starterquizpack1.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.unlockallquestions",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/unlock_part1.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.unlockallquestions",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/unlock_part2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.unlockallquestions",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/unlock_part3.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.Thecorrective1",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/Thecorrective1.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.basicpack200",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/BasicPack200.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.q1gpx1",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/Q1GrandPrix2025Pack1.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.q1gpx2",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/Q1GrandPrix2025Pack2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.kotaebapack1",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/kotaebaPack1.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.shoqkingpack1",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/SHOQKINGPack1_part1.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.shoqkingpack1",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/SHOQKINGPack1_part2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.basicpack2",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/BasicPack2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.atozpack1",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/AtoZPack1_part1.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.atozpack1",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/AtoZPack1_part2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.atozpack1",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/AtoZPack1_part3.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.atozpack2",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/AtoZPack2.zip"
     },
     {
       "id": "com.ATTENTION_SEEKING_MONSTERS.SNStheApp.highlevelpack1",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://nienu1976.github.io/SNStheApp-Contents/HighLevelPack1.zip"
     }
   ],
